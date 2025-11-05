@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment_1</title>
+</head>
+<body>
+    <h1 style="text-align: center; color: #1a8053;">John Doe Portfolio</h1>
+    <h3 style="text-align: center; color: #1a8053;">Professional Web Developer</h3>
+
+    <h2 style="color: #1a8053;">About Me</h2>
+    <p>  Hello! I'm John, a web developer with about 1 year of experience.
+         I work with HTML5 and CSS3, enjoy using Bootstrap to speed up Ul work,
+         and am building my JavaScript fundamentals to add interactivity.
+         I'm eager to learn, write clean code, and create user-friendly interfaces.
+         My journey in web development started during my college years,
+         and since then I've been continuously learning and adapting to new technologies.
+         I believe in writing clean, efficient code and creating user-friendly interfaces.</p>
+
+
+    <h2 style="background-color: #86ddb7;">skills</h2> 
+    <ul>  
+    <li><a href="#">HTML</a></li>  
+    <li><a href="#">CSS</a></li>
+    <li><a href="#">JavaScript</a></li>
+    <li><a href="#">React.Js</a></li>
+    <li><a href="#">Angular</a></li>
+    </ul>
+
+    <h2 style="color: #1a8053;">Experience Timeline</h2>
+
+    <table border="1" style="width: 100%;border-collapse: collapse;">
+     <caption>Professional Experience Overview</caption>
+
+    <thead>
+      <tr style="background-color: rgb(15, 72, 165); color: white;">
+          <th>Company</th>
+          <th>Logo</th>
+          <th>Role</th>
+          <th>Key Achievements</th>
+          <th>Dates</th>
+     </tr>
+    </thead>
+
+    <tbody>
+     <tr>
+          <td rowspan="2" align="center">TechCorp Solutions</td>
+          <td rowspan="2"><img style="width: 225px; height:225px;" src="logo1.png" alt="logo1"></td>
+          <td>Senior Full Stack Developer</td>
+          <td> 
+               <ul>
+               <li>Lead development of scalable applications </li>
+               <li>Mentor junior developers and ensure code quality </li>
+               <li>Architect scalable backend services </li>
+               </ul> 
+          </td>
+          <td>Jan 2023-Present</td>
+     </tr>
+
+     <tr>
+          <td>Full Stack Developer</td>
+          <td>
+               <ul>
+               <li>Level development of web applications</li>
+               <li>Mentor peers and improve collaboration</li>
+               <li>Enhanced performance and reliability</li>
+               </ul>
+          </td>
+          <td>2021-2023</td>
+     </tr>
+
+     <tr>
+          <td align="center">Digital Agency Pro</td>
+          <td><img style="background-image:contain; width: 215px; height:215px; padding: 10px;" src="logo2" alt="logo2"></td>
+          <td>Fronted Developer</td>
+          <td>
+               <ul>
+               <li>Built user interfaces from mockups</li>
+               <li>Implemented responsive designs</li>
+               <li>Conducted code reviews</li>
+               </ul>
+          </td>
+          <td>2019-2020</td>
+     </tr>
+
+     <tr>
+          <td align="center">Web Design Studio</td>
+          <td><img src="logo3.png" alt="logo3"></td>
+          <td>Junior Web Developer</td>
+          <td> 
+               <ul>
+               <li>Maintained existing websites </li>
+               <li>Fixed bugs and implemented features </li>
+               <li>Learned best practices </li>
+               </ul> 
+          </td>
+          <td>2019-2020</td>
+     </tr>
+    </tbody>
+    
+    <tfoot>
+     <tr>
+          <td colspan="5">Total Experience: 5+ years in web development</td>
+     </tr>
+    </tfoot>
+</table>
+
+<h2 style="color: #1a8053;">Contact Me</h2>
+<p>Feel free to reach out to me using the form below. I'd love to hear from you!</p>
+
+<form style="justify-content: space-between; align-items: center; margin-bottom: 20px; display:flex;" method="post">
+    <fieldset>
+     <legend>Personal Information</legend>
+      <div>
+          <label for="Name" style="display: inline-block; width: 45%; padding-right: 10px;">First Name:*</label>
+          <input id="Name" type="text" style="box-sizing:border-box; width: 50%; padding: 5px; height:20px;" required>
+     </div>
+     <br>
+     <div>
+          <label for="Last" style="display: inline-block; width: 45%; padding-right: 10px;">Last Name:* </label>
+          <input id="Last" type="text" style="box-sizing:border-box; width: 50%; padding: 5px; height:20px;" required>
+     </div>
+     <br>
+     <div>
+          <label for="email" style="display: inline-block; width: 45%; padding-right: 10px;">Email Address:*</label>
+          <input id="email" type="email" style="box-sizing:border-box; width: 50%; padding: 5px; height:20px;" required>
+     </div>
+     <br>
+     <div>
+          <label for="number" style="display: inline-block; width: 45%; padding-right: 10px;">Phone Number: </label>
+          <input id="number" type="tel" style="box-sizing:border-box; width: 50%; padding: 5px; height:20px;" required>
+     </div>
+     <br>
+     <div>
+          <label for="Date" style="display: inline-block; width: 45%; padding-right: 10px;">Preferred Meeting Date: </label>
+          <input id="Date" type="date" style="box-sizing:border-box; width: 50%; padding: 5px; height:20px;" required>
+     </div>
+     <br>
+      <div>
+          <label for="Time" style="display: inline-block; width: 45%; padding-right: 10px;">Best Time to Contact: </label>
+          <input id="Time" type="time" style="box-sizing:border-box; width: 50%; padding: 5px; height:20px;" required>
+     </div>
+    </fieldset>
+</form>
+
+<form style="justify-content: space-between; align-items: center; margin-bottom: 20px; display:flex;" method="post">
+     <fieldset>
+     <legend>Project Details</legend>
+     <div>
+     <label for="type" style="display: inline-block; width: 45%; padding-right: 10px;">Project Type:*</label>
+     <input id="type" type="text" style="box-sizing:border-box; width: 50%; padding: 5px; height:20px;" required>
+     </div>
+     <br>
+     <div>
+     <label for="Description" style="display: inline-block; width: 45%; padding-right: 10px;">Project Description:* </label>
+     <input id="Description" type="text" style="box-sizing:border-box; width: 50%; padding: 5px; height:20px;" required>
+     </div>
+     <br>
+     <div style="margin-bottom: 20px;">
+     <h4 style="font-weight: normal; margin-bottom: 10px;">Budget Range:</h4>
+          <div style="padding-left: 20px;">
+               <div style="margin-bottom: 5px;"><input type="radio" id="budget1" name="budget" value="under5k"><label for="budget1" style="width: auto;">Under $5,000</label></div>
+               <div style="margin-bottom: 5px;"><input type="radio" id="budget2" name="budget" value="5k-10k"><label for="budget2" style="width: auto;">$5,000 - $10,000</label></div>
+               <div style="margin-bottom: 5px;"><input type="radio" id="budget3" name="budget" value="10k-25k"><label for="budget3" style="width: auto;">$10,000 - $25,000</label></div>
+               <div style="margin-bottom: 5px;"><input type="radio" id="budget4" name="budget" value="over25k"><label for="budget4" style="width: auto;">Over $25,000</label></div>
+          </div>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+            <h4 style="margin-bottom: 10px;">Services Required (Check all that apply):</h4>
+             <div style="padding-left: 20px;">
+                <div style="margin-bottom: 5px;"><input type="checkbox" id="uiux" name="uiux" value="uiux"><label for="uiux" style="width: auto;">UI/UX Design</label></div>
+                <div style="margin-bottom: 5px;"><input type="checkbox" id="frontend" name="frontend" value="frontend"><label for="frontend" style="width: auto;">Frontend Development</label></div>
+                <div style="margin-bottom: 5px;"><input type="checkbox" id="backend" name="backend" value="backend"><label for="backend" style="width: auto;">Backend Development</label></div>
+                <div style="margin-bottom: 5px;"><input type="checkbox" id="hosting" name="hosting" value="hosting"><label for="hosting" style="width: auto;">Hosting & Deployment</label></div>
+                <div style="margin-bottom: 5px;"><input type="checkbox" id="support" name="support" value="support"><label for="support" style="width: auto;">Maintenance & Support</label></div>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+            <h4 style="margin-bottom: 10px;">How did you hear about me?</h4>
+            <select name="source" id="source" style="padding: 5px; height: 30px; width: 150px;">
+                <option value="">-- select source --</option>
+                <option value="google">Google</option>
+                <option value="social">Social Media</option>
+                <option value="referral">Referral</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        
+        <div style="margin-top: 20px;">
+            <button type="submit" style="background-color: #68b297; color: white; border: none; padding: 8px 15px; cursor: pointer; margin-right: 10px;">Send Message</button>
+            <button type="reset" style="background-color: #b40a00; color: white; border: none; padding: 8px 15px; cursor: pointer;">Clear Form</button>
+        </div>
+
+    </form>
+</div>
+
+     </fieldset>
+
+</form>
+
+    
+</body>
+</html>
